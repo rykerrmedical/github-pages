@@ -182,7 +182,7 @@ Each section (except for the last) is broken down as so:
     - [Centre for Safety and Development](https://www.centreforsafety.org/what-is-heat-training/) (costs lots of money)
 
 **Learn More:**
-- [FPC Working Group CPGs](https://jts.health.mil/index.cfm/CPGs/cpgs) (free)
+- [PFC Working Group CPGs](https://jts.health.mil/index.cfm/CPGs/cpgs) (free)
 - [Conflict & Health Journal](https://conflictandhealth.biomedcentral.com/about) (free/ open access)
 - [Medicine, Conflict & Survival Journal](https://www.tandfonline.com/journals/fmcs20) (free/ open access)
 - WHO Red Book [web](https://extranet.who.int/emt/sites/default/files/Red%20Book2021.pdf) [archive](https://archive.org/details/austere-medicine/WHO%20Red%20Book.pdf) (free)
