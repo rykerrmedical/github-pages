@@ -12,11 +12,13 @@ tags: [mechanical ventilation]
 
 Version 2 is official, take a look and [get in touch](https://www.rykerrmedical.com/talk-to-us/) with any thoughts!
 
-[Version 2 PDF Download](https://archive.org/download/vent-book-draft-1/Rykerr%20Medical's%20Vent%20Management%20Guide%20-%20Version%202.pdf)
+[Version 2 PDF Download](https://ia601001.us.archive.org/23/items/vent-book-draft-1/Rykerr%20Medical's%20Vent%20Management%20Guide%20-%20Version%202.pdf)
 
-[Version 2 In-Browser View](https://ia601001.us.archive.org/23/items/vent-book-draft-1/Rykerr%20Medical's%20Vent%20Management%20Guide%20-%20Version%202.pdf)
+[Version 2 In-Browser View](https://archive.org/details/vent-book-draft-1/Rykerr%20Medical%27s%20Vent%20Management%20Guide%20-%20Version%202.pdf)
 
 Hoping to have print copies available for purchase real soon!
+
+<img src="https://raw.githubusercontent.com/rykerrmedical/website-files/main/images/vent-management/v2-title-page.jpg" alt="v2-title-page" />
 
 <br>
 
@@ -30,7 +32,7 @@ There's a short story in the document about how this whole idea got kicked off, 
 
 <br>
 
-<img src="https://raw.githubusercontent.com/rykerrmedical/website-files/main/images/vent-management/vent-book-cover.jpeg" alt="diltiazem-example" />
+<img src="https://raw.githubusercontent.com/rykerrmedical/website-files/main/images/vent-management/vent-book-cover.jpeg" alt="v1-cover" />
 
 <br>
 
