@@ -18,7 +18,7 @@ Version 2 is official, take a look and [get in touch](https://www.rykerrmedical.
 
 Hoping to have print copies available for purchase real soon!
 
-<img src="https://raw.githubusercontent.com/rykerrmedical/website-files/main/images/vent-management/v2-title-page.jpg" alt="v2-title-page" />
+<img src="https://raw.githubusercontent.com/rykerrmedical/website-files/main/images/vent-management/v2-title-page.jpg" alt="v2-title-page" width="400"/>
 
 <br>
 
@@ -32,7 +32,7 @@ There's a short story in the document about how this whole idea got kicked off, 
 
 <br>
 
-<img src="https://raw.githubusercontent.com/rykerrmedical/website-files/main/images/vent-management/vent-book-cover.jpeg" alt="v1-cover" />
+<img src="https://raw.githubusercontent.com/rykerrmedical/website-files/main/images/vent-management/vent-book-cover.jpeg" alt="v1-cover" width="400"/>
 
 <br>
 
