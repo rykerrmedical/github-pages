@@ -66,9 +66,9 @@ Each section (except for the last) is broken down as so:
 
 **Courses & Certs:**
 - [Disasterready.org: Humanitarian Essentials](https://www.disasterready.org/humanitarian-essentials) (free, online)
-- [Bulding a Better Response Course](https://buildingabetterresponse.org/) (free, online)
+- [Building a Better Response Course](https://buildingabetterresponse.org/) (free, online)
 - [FCCS: Resource Limited](https://sccm.org/Education-Center/Educational-Programming/Fundamentals/Fundamental-Critical-Care-Support-Resource-Limited) (costs money, tough to find)
-- [World Extreme Medicine: Humanitarian Medicine Course](https://worldextrememedicine.com/extreme-medicine-courses/humanitarian-medicine-course-castleton/) (costs lots of money, in-person)
+- [World Extreme Medicine: Humanitarian Medicine Course](https://worldextrememedicine.com/product-category/extreme-medicine-courses/humanitarian-disaster-medicine/) (costs lots of money, in-person)
 
 **Learn More:**
 - In Control: A Practical Handbook for Professionals Working in Health Emergencies Internationally [free pdf download](https://www.incontrol-handbook.org)
@@ -111,7 +111,7 @@ Each section (except for the last) is broken down as so:
 
 **Learn More:**
 - [Aerie Backcountry Medicine WFR Manual](https://www.aeriemedicine.com/textbook/) (free, high utility for BLS-level stuff)
-- [Wilderness Medical Sociewty (WMS) Clinical Practice Guidelines (CPGs)](https://wms.org/WMS/WMS/Research/WEM/CPG.aspx) (free, high utility for all levels of clinicians)
+- [Wilderness Medical Society (WMS) Clinical Practice Guidelines (CPGs)](https://wms.org/WMS/WMS/Research/WEM/CPG.aspx) (free, high utility for all levels of clinicians)
 - [Blog: Wildland Fire Medic, Beginners Guide by Medics en Route](https://www.medicsenroute.com/becoming-a-wildland-fire-line-medic/) (free, high utility if interested in fireline work)
 
 **Potential Leads:**
@@ -143,7 +143,7 @@ Each section (except for the last) is broken down as so:
     - ICS 400 Advanced ICS for Command and General Staff
 
 **Learn More:**
-- [Disaster Medicine Collection on Archive.org](https://openlibrary.org/search?q=disaster+medicine&mode=ebooks&has_fulltext=true&language=eng) (all books listed are free to borrow)
+- [Disaster Medicine Collection on Open Library](https://openlibrary.org/search?q=disaster+medicine&mode=ebooks&has_fulltext=true&language=eng) (all books listed are free to borrow)
 - Book chapters on [InTech Open](https://www.intechopen.com/) (all free)
     - "Disasters and Disaster Medicine" in Essentials of Accident and Emergency Medicine, chapter by A. S. Alsheikhly [web](https://www.intechopen.com/chapters/58936) [archive](https://archive.org/details/austere-medicine/Disasters%20and%20Disaster%20Medicine.pdf)
     - "Considerations in Mass Casualty and Disaster Management" in Emergency Medicine - An International Prespective, chapter by P. Aitken & P. Leggat [web](https://www.intechopen.com/chapters/31947) [archive](https://archive.org/details/austere-medicine/Considerations%20in%20Mass%20Casualty%20and%20Disaster%20Management.pdf)
@@ -175,7 +175,7 @@ Each section (except for the last) is broken down as so:
     - [COROM](https://corom.edu.mt/austere-emergency-care/)
     - [Ragged Edge](https://www.raggededgesolutions.com/#Courses)
     - [Anyone Not Ready](https://anyonenotready.com/aec/)
-    - [SOAR](https://www.soarescue.com/eap)
+    - [SOAR](https://www.soarescue.com/train/eap)
 - [European Medics, Tactical Clinical Operations](https://www.europeanmedics.eu/courses/tco-course) (costs lots of money)
 - Hostile Environment Awareness Training
     - [CADUS](https://www.cadus.org/en/what-we-do/training/heat/) (costs lots of money, but sometimes free for their people)
@@ -192,7 +192,7 @@ Each section (except for the last) is broken down as so:
 - [Hoof And Skull Aid Station References](https://hoofskull.com/pages/team-room) (free)
 
 **Potential Leads:**
-- [CADUS](www.cadus.org/en/) (Ukraine, Gaza; all ALS providers, rarely BLS opportunities)
+- [CADUS](https://www.cadus.org/en/) (Ukraine, Gaza; all ALS providers, rarely BLS opportunities)
 - [Frontline Medics](https://frontlinemedics.org/) (Ukraine; all ALS providers)
 - [UK Med](https://www.uk-med.org/) (Ukraine, Gaza; all ALS providers)
 - [MM Rescue](https://www.instagram.com/mmrescueua/) (Ukraine, mostly physicians and anesthetists)
@@ -245,7 +245,7 @@ And then this section is just a list of resources that span multiple disciplines
 
 Book: Improvised Medicine by Kenneth V. Iserson [free on archive.org](https://archive.org/details/improvised-medicine-2nd-ed-by-kenneth-iserson-md-2016/mode/2up)
 
-Document: WHO, Medical Evacuation in Emergencies [web](https://iris.who.int/bitstream/handle/10665/381815/9789240112513-eng.pdf) [archive](https://archive.org/details/austere-medicine/WHO%20Medical%20Evacuation%20in%20Amergencies.pdf)
+Document: WHO, Medical Evacuation in Emergencies [web](https://iris.who.int/bitstream/handle/10665/381815/9789240112513-eng.pdf) [archive](https://archive.org/details/austere-medicine/WHO%20Medical%20Evacuation%20in%20Emergencies.pdf)
 
 Single Podcast: Dan Taylor Discusses Non-traditional Opportunities for Paramedics, The Rykerr Medical Podcast
 - [Link to episode](https://www.rykerrmedical.com/podcast/#dan-taylor-chats-non-traditional-paramedic-work)
