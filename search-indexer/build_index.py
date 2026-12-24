@@ -506,12 +506,16 @@ def _index_one_pdf(conn, pdf_url, force_substr, stats, by_permalink, by_author_y
     # start_page/end_page, so a section split into several word-count
     # windows still knows which pages EVERY one of its pieces came from,
     # not just the section as a whole.
+    # The vent book only: each chunk gets its own page range/link (the page(s)
+    # its words are actually on) instead of inheriting its whole section's.
+    per_chunk_pages = pdf_ingest.content_type_tag(pdf_url) == "book"
     blocks = [
         {
             "heading_path": s["heading_path"],
             "text": s["text"],
             "start_page": s["start_page"],
             "end_page": s["end_page"],
+            **({"page_starts": s.get("page_starts")} if per_chunk_pages else {}),
         }
         for s in sections
     ]

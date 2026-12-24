@@ -32,10 +32,9 @@ Two entry points:
 import config
 
 
-def _word_windows(text):
-    """The low-level split: text -> overlapping word-count windows, no
-    prefix, no structure awareness. Returns [] for empty/whitespace-only
-    text."""
+def _word_windows_spans(text):
+    """Like _word_windows, but each window comes with the index of its first
+    and last word in text.split(): [(window, first_idx, last_idx), ...]."""
     words = text.split()
     if not words:
         return []
@@ -49,11 +48,30 @@ def _word_windows(text):
     while start < len(words):
         piece = words[start : start + size]
         if len(piece) >= config.MIN_CHUNK_WORDS or start == 0:
-            windows.append(" ".join(piece))
+            windows.append((" ".join(piece), start, start + len(piece) - 1))
         if start + size >= len(words):
             break
         start += step
     return windows
+
+
+def _word_windows(text):
+    """The low-level split: text -> overlapping word-count windows, no
+    prefix, no structure awareness. Returns [] for empty/whitespace-only
+    text."""
+    return [w for w, _, _ in _word_windows_spans(text)]
+
+
+def _page_at(page_starts, word_idx):
+    """page_starts: [(first_word_index, page_number), ...] ascending. The
+    page holding the word at word_idx."""
+    page = page_starts[0][1]
+    for first, pg in page_starts:
+        if first <= word_idx:
+            page = pg
+        else:
+            break
+    return page
 
 
 def chunk_text(text):
@@ -109,9 +127,15 @@ def chunk_structured_text(title, blurb, blocks, tags=None):
             block_lead.append(f"[{block['heading_path']}]")
         prefix = "\n".join(block_lead) + "\n\n"
 
-        extra = {k: v for k, v in block.items() if k != "text"}
-        for window in _word_windows(block["text"]):
-            chunks.append({**extra, "text": prefix + window})
+        extra = {k: v for k, v in block.items() if k not in ("text", "page_starts")}
+        page_starts = block.get("page_starts")
+        for window, first, last in _word_windows_spans(block["text"]):
+            piece_extra = dict(extra)
+            if page_starts:
+                # per-chunk pages instead of the whole section's range
+                piece_extra["start_page"] = _page_at(page_starts, first)
+                piece_extra["end_page"] = _page_at(page_starts, last)
+            chunks.append({**piece_extra, "text": prefix + window})
     return chunks
 
 

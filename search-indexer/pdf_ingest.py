@@ -1248,7 +1248,8 @@ def _merge_tiny_sections(sections, min_words=25):
     for sec in sections:
         if carry is not None:
             sec = {**sec, "text": carry["text"] + "\n\n" + sec["text"],
-                   "start_page": min(carry["start_page"], sec["start_page"])}
+                   "start_page": min(carry["start_page"], sec["start_page"]),
+                   "page_starts": None}
             carry = None
         if len(sec["text"].split()) < min_words:
             title = (sec["heading_path"] or "").split("; ")[-1]
@@ -1258,7 +1259,8 @@ def _merge_tiny_sections(sections, min_words=25):
         out.append(sec)
     if carry is not None:
         if out:
-            out[-1] = {**out[-1], "text": out[-1]["text"] + "\n\n" + carry["text"], "end_page": carry["end_page"]}
+            out[-1] = {**out[-1], "text": out[-1]["text"] + "\n\n" + carry["text"], "end_page": carry["end_page"],
+                       "page_starts": None}
         else:
             out.append(carry)
     return out
@@ -1581,22 +1583,33 @@ def extract_pdf_pages(pdf_bytes, pdf_url):
 
     def _flush_section():
         if current_section is not None and current_section["texts"]:
+            # page_starts: [(index of the page's first word within this
+            # section's text, page number)], so the chunker can give each
+            # word-window its own page range (used for the vent book only).
+            page_starts = []
+            offset = 0
+            for pg, t in zip(current_section["pages"], current_section["texts"]):
+                page_starts.append((offset, pg))
+                offset += len(t.split())
             sections.append({
                 "start_page": current_section["start_page"],
                 "end_page": current_section["end_page"],
                 "heading_path": current_section["heading_path"],
                 "text": "\n\n".join(current_section["texts"]),
+                "page_starts": page_starts,
             })
 
     for page_number, heading_path, text in kept_pages:
         if current_section is not None and current_section["heading_path"] == heading_path:
             current_section["end_page"] = page_number
             current_section["texts"].append(text)
+            current_section["pages"].append(page_number)
         else:
             _flush_section()
             current_section = {
                 "start_page": page_number, "end_page": page_number,
                 "heading_path": heading_path, "texts": [text],
+                "pages": [page_number],
             }
     _flush_section()
 
