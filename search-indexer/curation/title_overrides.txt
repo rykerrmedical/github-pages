@@ -11,3 +11,6 @@ https://archive.org/download/clinical-guides/Management%20of%20the%20Sick%20Baby
 # intervention"/"across all included studies" Cochrane review section
 # headings) -- Cochrane Database Syst Rev 2017, O'Shea JE et al.
 https://archive.org/download/papers-peds-airway-video/O%27Shea%202017.pdf = Orotracheal intubation in infants performed with a stylet versus without a stylet
+
+# Vent book Version 2: the PDF's embedded title says "Working Copy" (Google Doc export leftover). Ryan, 2026-12-24.
+https://archive.org/download/vent-book-draft-1/Rykerr%20Medical%27s%20Vent%20Management%20Guide%20-%20Version%202.pdf = Rykerr Medical's Vent Management Guide - Version 2
