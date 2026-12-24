@@ -304,6 +304,21 @@
   "source": "metadata",
   "title": "25.1 Adrenergics and Anticholinergics - Pharmacology for Nurses"
  },
+ "https://references.rykerrmedical.com/Bauer2016a.html": {
+  "manual": true,
+  "source": "manual",
+  "title": "BiPAP: Do you understand absolute versus additive"
+ },
+ "https://references.rykerrmedical.com/Bauer2016b.html": {
+  "manual": true,
+  "source": "manual",
+  "title": "Driving pressure"
+ },
+ "https://references.rykerrmedical.com/Bauer2016c.html": {
+  "manual": true,
+  "source": "manual",
+  "title": "Henry’s Law – fixing hypoxia?"
+ },
  "https://references.rykerrmedical.com/Bauer2022_pH_Vasopressin.html": {
   "auto": "Association of Arterial pH With Hemodynamic Response to Vasopressin in Patients With Septic Shock: An Observational Cohort Study",
   "pdf": "https://archive.org/download/vent-book-references/Bauer2022_pH_Vasopressin.pdf",
@@ -1333,6 +1348,16 @@
   "source": "manual",
   "title": "ECG Cases 12: RBBB + Occlusion MI"
  },
+ "https://references.rykerrmedical.com/Metz2016a.html": {
+  "manual": true,
+  "source": "manual",
+  "title": "Recruitment maneuver"
+ },
+ "https://references.rykerrmedical.com/Metz2016b.html": {
+  "manual": true,
+  "source": "manual",
+  "title": "Stepwise recruitment maneuver"
+ },
  "https://references.rykerrmedical.com/Middlekauff2022_Drugs_n_Vascular_Dysfxn.html": {
   "auto": "Drugs of Misuse: Focus on Vascular Dysfunction",
   "pdf": "https://archive.org/download/files-for-blogs/Middlekauff2022_Drugs_n_Vascular_Dysfxn.pdf",
@@ -1399,6 +1424,11 @@
   "pdf": "https://archive.org/download/vent-book-references/Murias2014.pdf",
   "source": "heading",
   "title": "The Physiology of Ventilation"
+ },
+ "https://references.rykerrmedical.com/Murphy2017a.html": {
+  "manual": true,
+  "source": "manual",
+  "title": "Regulation of breathing: Factors influencing rate and depth | Part 3"
  },
  "https://references.rykerrmedical.com/NHLBI2004.html": {
   "auto": "Higher versus Lower Positive End-Expiratory Pressures in Patients with the Acute Respiratory Distress Syndrome",
@@ -2060,6 +2090,11 @@
   "source": "metadata",
   "title": "EMCrit 176 – Updated EMCrit Rapid Sequence Intubation Checklist"
  },
+ "https://references.rykerrmedical.com/Weingart2016a.html": {
+  "manual": true,
+  "source": "manual",
+  "title": "Driving pressure with Dr. Roy Brower"
+ },
  "https://references.rykerrmedical.com/Weingart2016b.html": {
   "auto": "Managing Initial Mechanical Ventilation in the Emergency Department",
   "pdf": "https://archive.org/download/vent-book-references/Weingart2016b.pdf",
@@ -2101,6 +2136,11 @@
   "pdf": "https://archive.org/download/files-for-blogs/Wilson2019.pdf",
   "source": "metadata",
   "title": "Tetralogy of Fallot"
+ },
+ "https://references.rykerrmedical.com/Wingfield2012a.html": {
+  "manual": true,
+  "source": "manual",
+  "title": "High risk OB/ GYN"
  },
  "https://references.rykerrmedical.com/Wong2021_CO2_Neonates.html": {
   "auto": "Carbon dioxide levels in neonates: what are safe parameters?",
