@@ -17,14 +17,6 @@ CEU offerings are being hosted on Moodle at [lms.rykerrmedical.com](https://lms.
 
 <br>
 
-### Verify an Existing CEU Cert
-
-1. Navigate to [moodle](https://lms.rykerrmedical.com/mod/customcert/verify_certificate.php)
-2. Enter certificate code from CEU cert
-3. If no code entered (i.e., prior to implemantation of this process, [get in touch](https://www.rykerrmedical.com/talk-to-us/) and we can verify manually
-
-<br>
-
 ### How It Works
 
 1. Navigate to [lms.rykerrmedical.com](https://lms.rykerrmedical.com)
@@ -32,6 +24,14 @@ CEU offerings are being hosted on Moodle at [lms.rykerrmedical.com](https://lms.
 3. Click "site home" and then "available courses"
 4. Get after it :)
 5. Also consider downloading the app: [apple](https://itunes.apple.com/app/moodle-mobile/id633359593?mt=8) [android](https://play.google.com/store/apps/details?id=com.moodle.moodlemobile)
+
+<br>
+
+### Verify an Existing CEU Cert
+
+1. Navigate to [moodle](https://lms.rykerrmedical.com/mod/customcert/verify_certificate.php)
+2. Enter certificate code from CEU cert
+3. If no code entered (i.e., prior to implemantation of this process, [get in touch](https://www.rykerrmedical.com/talk-to-us/) and we can verify manually
 
 <br>
 
