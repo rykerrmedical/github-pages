@@ -17,7 +17,7 @@ CEU offerings are being hosted on Moodle at [lms.rykerrmedical.com](https://lms.
 
 <br>
 
-###Verify an Existing CEU Cert
+### Verify an Existing CEU Cert
 
 1. Navigate to [moodle](lms.rykerrmedical.com/mod/customcert/verify_certificate.php)
 2. Enter certificate code from CEU cert
