@@ -7,13 +7,15 @@ tags: [education/ teaching, general information]
 
 # Continuing Education
 
-Rykerr Medical LLC is now offering continuing education for certain activities through Santa Fe Community College.  At the moment this is just for EMS folks, but as we get a system in place for nurses and providers we'll update things here.
+Rykerr Medical LLC is now offering continuing education for certain activities through two partners: EMS folks get credit through the EMS Institute at Santa Fe Community College, and RNs get credit through Project ECHO/ NM Child Ready at the University of New Mexico.
 
 CEU offerings are being hosted on Moodle at [lms.rykerrmedical.com](https://lms.rykerrmedical.com) - it's a free LMS that works well on mobile.  Take a look and see what we have posted.  And keep checking back, there will be more added as time allows!
 
 ### [Rykerr Medical Moodle Page](https://lms.rykerrmedical.com)
 
-### [EMSI at SFCC](https://www.sfcc.edu/programs/paramedicine/)
+### [EMSI at SFCC](https://www.sfcc.edu/programs/emergency-medical-services-institute-emsi/) (EMS CEUs)
+
+### [Project ECHO](https://projectecho.unm.edu/)/ [NM Child Ready](https://hsc.unm.edu/medicine/departments/emergency-medicine/programs/pem/child-ready/) (RN CEUs)
 
 <br>
 
@@ -36,34 +38,39 @@ CEU offerings are being hosted on Moodle at [lms.rykerrmedical.com](https://lms.
 <br>
 
 ### Summary of Offerings
-[**Vent Book v1 Review - 8 hours - Airway, Respiration & Ventilation**](https://lms.rykerrmedical.com/course/view.php?id=8)
+[**Vent Book v1 Review - 8 hours - Airway, Respiration & Ventilation**](https://lms.rykerrmedical.com/course/view.php?id=21)
 <br>
 Review questions for the book: [Rykerr Medical's Vent Management Guide for Invasive Mechanical Ventilation in Transport](https://www.rykerrmedical.com/clinical-resources/vent-management/).  180 questions or so to make sure that you dial in everything contained in that manual.
 <br>
 <br>
-[**Blog: Dead Space Illustrations - 1 hour - Airway, Respiration & Ventilation**](https://lms.rykerrmedical.com/course/view.php?id=10)
+[**Blog: Dead Space Illustrations - 1 hour - Airway, Respiration & Ventilation**](https://lms.rykerrmedical.com/course/view.php?id=18)
 <br>
 This activity includes a re-presentation of content from the [Blog: Dead Space Illustrations](https://www.rykerrmedical.com/2021/06/20/dead-space-illustrations.html) and associated review questions.
 <br>
 <br>
-[**Blog: Chest Tube Management in Transport - 1 hour - Trauma**](https://lms.rykerrmedical.com/course/view.php?id=12)
+[**Blog: Chest Tube Management in Transport - 1 hour - Trauma**](https://lms.rykerrmedical.com/course/view.php?id=17)
 <br>
 Brush up on your knowledge of chest tube management with this CEU activity based on the [Blog: Chest Tube Management in Transport](https://www.rykerrmedical.com/2025/01/07/chest-tubes.html) that is full of awesome info and a few great illustrations :)
 <br>
 <br>
-[**Podcast: Trauma Questions & More w/ Doc Fisher - 1 hour - Trauma**](https://lms.rykerrmedical.com/course/view.php?id=11)
+[**Podcast: Trauma Questions & More w/ Doc Fisher - 1 hour - Trauma**](https://lms.rykerrmedical.com/course/view.php?id=16)
 <br>
 After listening to our chat with Doc Fisher (over at [the podcast page](https://www.rykerrmedical.com/podcast/#trauma-questions-and-more-w-doc-fisher)), get credit for doing so by answering just a few questions on the stuff we chat about.
 <br>
 <br>
-[**Video: Stylets & Bougies for Kiddos - 1 hour - Special Considerations, Pediatrics**](https://lms.rykerrmedical.com/course/view.php?id=9)
+[**Video: Stylets & Bougies for Kiddos - 1 hour - Special Considerations, Pediatrics**](https://lms.rykerrmedical.com/course/view.php?id=19)
 <br>
 Watch the video in Moodle (versus [where it normally lives over on YouTube](https://youtu.be/in8RQ8yzBU0?si=2ERwD_MCAoQzVbAZ)) and then answer a few questons to make sure you've got all the key points handled.
 <br>
 <br>
-[**Video: Perfusion Index in EMS - 1 hour - Medical**](https://lms.rykerrmedical.com/course/view.php?id=7)
+[**Video: Perfusion Index in EMS - 1 hour - Medical**](https://lms.rykerrmedical.com/course/view.php?id=20)
 <br>
 Watch the video in Moodle (versus [where it normally lives over on YouTube](https://youtu.be/in8RQ8yzBU0?si=2ERwD_MCAoQzVbAZ)) and then work thru the questions that go along with it.
+<br>
+<br>
+[**Podcast: Wes & Ryan on Ketamine, Finger Thor & POCUS in EMS - 1.5 hours - Medical**](https://lms.rykerrmedical.com/course/view.php?id=15)
+<br>
+After listening to Wes & Ryan chat about ketamine, finger thoracostomy and POCUS (over at [the podcast page](https://www.rykerrmedical.com/podcast/#wes-ryan-on-ketamine-finger-thor-pocus-in-ems)), get credit for doing so by answering a few questions on the stuff we chat about.
 <br>
 <br>
 ...more to come soon!
