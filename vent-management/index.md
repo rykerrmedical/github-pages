@@ -14,7 +14,7 @@ Version 2 is official, take a look and [get in touch](https://www.rykerrmedical.
 
 [Version 2 PDF Download](https://ia601001.us.archive.org/23/items/vent-book-draft-1/Rykerr%20Medical's%20Vent%20Management%20Guide%20-%20Version%202.pdf)
 
-[Version 2 In-Browser View](https://archive.org/details/vent-book-draft-1/Rykerr%20Medical%27s%20Vent%20Management%20Guide%20-%20Version%202.pdf)
+[Version 2 In-Browser View](https://archive.org/details/vent-book-draft-1/Rykerr%20Medical%27s%20Vent%20Management%20Guide%20-%20Version%202)
 
 Hoping to have print copies available for purchase real soon!
 
@@ -22,17 +22,7 @@ Hoping to have print copies available for purchase real soon!
 
 <br>
 
-For Details on Version 1 and the process behind it all:
-
-[Version 1 PDF Download](https://archive.org/download/vent-book-draft-1/Rykerr%20Medical%27s%20Vent%20Management%20Guide%20-%20Version%201.pdf)
-
-[Buy a Copy of Version 1 (but know the pdf is free)](https://www.amazon.com/Rykerr-Medicals-Vent-Management-Guide/dp/1734925205)
-
 There's a short story in the document about how this whole idea got kicked off, but suffice it to say that there was a bad experience that served as the catalyst to the whole thing.  That was back in NM a few years ago, hence a bit of overflow into the Rykerr Medical LLC logo. Anyways, the hope is that resources like this can help others avoid that sort of personal development experience.
-
-<br>
-
-<img src="https://raw.githubusercontent.com/rykerrmedical/website-files/main/images/vent-management/vent-book-cover.jpeg" alt="v1-cover" width="400"/>
 
 <br>
 
@@ -68,4 +58,4 @@ There's a video on this over in [The Tech Side](https://www.rykerrmedical.com/th
 
 It is inevitable that the final version we have posted on this page could be made better in many ways, so the idea is that this is to be an ongoing project with future versions to come out over time.  Any and all feedback is both welcome and encouraged, so feel free to get in touch if you have feedback, critiques, or ideas on how we might communicate concepts differently. 
 
-And if you'd like to pitch in on the next edition, feel free to contribute by adding comments here: [Version 2 Draft](https://docs.google.com/document/d/1qA-LlMUYYe3KMuRhMyAtLAy23NcNb236ZBnK8Irkp6k/edit?pli=1&tab=t.0)
+And if you'd like to pitch in on the next edition, feel free to contribute by adding comments here: [Vent Book - Working Copy](https://docs.google.com/document/d/1qA-LlMUYYe3KMuRhMyAtLAy23NcNb236ZBnK8Irkp6k/edit?pli=1&tab=t.0)
