@@ -9,6 +9,8 @@ blurb: case review of a female patient with post partum pre-eclampsia one week a
 
 Update Dec 2026: caught an inconsistency in this post while creating a new CEU opportunity for it.  We misspoke about the direction of correlation between PAD and a BP in the leg.  Got it fixed now.  Also check out the CEU offering [here](https://www.rykerrmedical.com/coned-ceus/)
 
+<br>
+
 Let’s start with a case overview.  Extremely detailed dispatch info was: inter-facility flight request for a patient with sepsis, magnesium infusion running.
 
 Differential based on this information alone includes two broad categories: something labor-related (pre-term labor, pre-eclampsia/ eclampsia, etc.) and marked bronchospasm (perhaps also asthma or COPD with concurrent sepsis).  Could also be Torsades or hypomagnesemia, but those  seem a bit less likely.

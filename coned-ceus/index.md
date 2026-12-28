@@ -60,17 +60,22 @@ After listening to our chat with Doc Fisher (over at [the podcast page](https://
 <br>
 [**Video: Stylets & Bougies for Kiddos - 1 hour - Special Considerations, Pediatrics**](https://lms.rykerrmedical.com/course/view.php?id=19)
 <br>
-Watch the video in Moodle (versus [where it normally lives over on YouTube](https://youtu.be/in8RQ8yzBU0?si=2ERwD_MCAoQzVbAZ)) and then answer a few questons to make sure you've got all the key points handled.
+Watch the video in Moodle (versus [where it normally lives over on YouTube](https://youtu.be/in8RQ8yzBU0?si=2ERwD_MCAoQzVbAZ)) and then answer a few questions to make sure you've got all the key points handled.
 <br>
 <br>
 [**Video: Perfusion Index in EMS - 1 hour - Medical**](https://lms.rykerrmedical.com/course/view.php?id=20)
 <br>
-Watch the video in Moodle (versus [where it normally lives over on YouTube](https://youtu.be/in8RQ8yzBU0?si=2ERwD_MCAoQzVbAZ)) and then work thru the questions that go along with it.
+Watch the video in Moodle (versus [where it normally lives over on YouTube](https://www.youtube.com/watch?v=DIS8a58aL6A)) and then work thru the questions that go along with it.
 <br>
 <br>
 [**Podcast: Wes & Ryan on Ketamine, Finger Thor & POCUS in EMS - 1.5 hours - Medical**](https://lms.rykerrmedical.com/course/view.php?id=15)
 <br>
 After listening to Wes & Ryan chat about ketamine, finger thoracostomy and POCUS (over at [the podcast page](https://www.rykerrmedical.com/podcast/#wes-ryan-on-ketamine-finger-thor-pocus-in-ems)), get credit for doing so by answering a few questions on the stuff we chat about.
+<br>
+<br>
+[**Blog: Post Partum Pre-Eclampsia - 1 hour - Special Considerations, Other (Ob/ Gyn)**](https://lms.rykerrmedical.com/course/view.php?id=22)
+<br>
+[Read the blog](https://www.rykerrmedical.com/2026/07/04/case-post-partum-pre-eclampsia.html), work thru the Moodle course (which includes a cursory review of the references cited), then get them credits!
 <br>
 <br>
 ...more to come soon!
