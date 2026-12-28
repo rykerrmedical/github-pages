@@ -51,6 +51,7 @@ import time
 
 from tqdm import tqdm
 
+import archive_items
 import chunker
 import config
 import crawl
@@ -360,7 +361,7 @@ def _resolve_citation_entry(entry, by_permalink, by_author_year):
     return targets
 
 
-def index_pdfs(conn, pdf_urls, by_permalink, by_author_year, force_substr=None):
+def index_pdfs(conn, pdf_urls, by_permalink, by_author_year, force_substr=None, md5s=None, deadline=None, isolate=False):
     """Checks every discovered PDF, skipping the download entirely when
     a cheap HEAD-request signal (ETag/Last-Modified/size) matches what
     was stored last time AND pdf_ingest.PDF_PIPELINE_VERSION hasn't
@@ -376,13 +377,22 @@ def index_pdfs(conn, pdf_urls, by_permalink, by_author_year, force_substr=None):
     here are almost always archive.org links, and archive.org URLs
     already carry a real item/file name (e.g. "vent-book-draft-1", or a
     filename like "Field Reference Guides Draft with Links.pdf"), not an
-    opaque hash."""
+    opaque hash.
+
+    md5s / deadline / isolate are for the archive.org account PDFs (see
+    archive_items.py): known file hashes, a time after which no further PDF
+    is started, and reading each PDF in a separate process. A list is
+    processed in the order given, a set in sorted order."""
     stats = {"seen": 0, "changed": 0, "unchanged": 0, "chunks_written": 0, "failed": 0}
 
-    for pdf_url in tqdm(sorted(pdf_urls), desc="checking PDFs"):
+    ordered = pdf_urls if isinstance(pdf_urls, list) else sorted(pdf_urls)
+    for pdf_url in tqdm(ordered, desc="checking PDFs"):
+        if deadline is not None and time.time() > deadline:
+            print(f"  time limit reached: {len(ordered) - stats['seen']} PDF(s) left for the next run")
+            break
         stats["seen"] += 1
         try:
-            _index_one_pdf(conn, pdf_url, force_substr, stats, by_permalink, by_author_year)
+            _index_one_pdf(conn, pdf_url, force_substr, stats, by_permalink, by_author_year, md5s, isolate)
         except Exception as e:
             # A single PDF's processing throwing is not a reason to lose
             # an entire run. Confirmed as a real, non-hypothetical risk
@@ -401,10 +411,15 @@ def index_pdfs(conn, pdf_urls, by_permalink, by_author_year, force_substr=None):
     return stats
 
 
-def _index_one_pdf(conn, pdf_url, force_substr, stats, by_permalink, by_author_year):
+def _index_one_pdf(conn, pdf_url, force_substr, stats, by_permalink, by_author_year, md5s=None, isolate=False):
     forced = force_substr is not None and force_substr in pdf_url.lower()
     previous_signal = store.get_source_signal(conn, pdf_url)
-    remote_signal = pdf_ingest.get_remote_signal(pdf_url)
+    known_md5 = (md5s or {}).get(pdf_url)
+    if known_md5 and (previous_signal is None or previous_signal.startswith("md5:")):
+        remote_signal = f"md5:{known_md5}"
+    else:  # not on the account, or first indexed under the older HEAD signal
+        remote_signal = pdf_ingest.get_remote_signal(pdf_url)
+    run = archive_items.isolated if isolate else (lambda fn, *args: fn(*args))
 
     if not forced and remote_signal is not None and _versioned(remote_signal) == previous_signal:
         stats["unchanged"] += 1
@@ -416,15 +431,15 @@ def _index_one_pdf(conn, pdf_url, force_substr, stats, by_permalink, by_author_y
 
     title = (
         curation.resolve_title_override(pdf_url)
-        or pdf_ingest.pdf_title(pdf_bytes, pdf_url)
+        or run(pdf_ingest.pdf_title, pdf_bytes, pdf_url)
     )
     if not curation.resolve_title_override(pdf_url) and not pdf_ingest.content_type_tag(pdf_url):
         # A third-party paper: when the stored title would be junk (empty
         # metadata, an Author-Year file name, a code), use the title printed
         # on page 1 instead. Never touches Ryan's own books/documents.
-        _meta, _head = reference_titles.pdf_title_candidates(pdf_bytes)
+        _meta, _head = run(reference_titles.pdf_title_candidates, pdf_bytes)
         if not _meta or reference_titles.is_junk_title(_meta):
-            _better, _src = reference_titles.best_title(pdf_bytes, pdf_url)
+            _better, _src = run(reference_titles.best_title, pdf_bytes, pdf_url)
             if _better and _src in ("heading", "metadata"):
                 title = _better
 
@@ -442,7 +457,7 @@ def _index_one_pdf(conn, pdf_url, force_substr, stats, by_permalink, by_author_y
     # dies with no chance to flush normal buffered output). This is the
     # only way to know which PDF it was.
     print(f"  extracting {pdf_url} ...", flush=True)
-    sections, citation_entries, total_pages = pdf_ingest.extract_pdf_pages(pdf_bytes, pdf_url)
+    sections, citation_entries, total_pages = run(pdf_ingest.extract_pdf_pages, pdf_bytes, pdf_url)
 
     # Resolve and store this PDF's citation-blurb mentions regardless of
     # whether `sections` ends up empty — this is the one point where we
@@ -797,8 +812,29 @@ def build(force_full=False, force_substr=None):
         discovered_pdfs = [u for u in discovered_pdfs if u not in superseded_pdfs]
         print(f"Auto-excluded {len(superseded_pdfs)} superseded PDF version(s) (see notes above)")
 
-    print(f"\nChecking {len(discovered_pdfs)} linked PDF(s)")
-    pdf_stats = index_pdfs(conn, discovered_pdfs, by_permalink, by_author_year, force_substr)
+    # Everything else on Ryan's archive.org account, linked or not.
+    archive_known, archive_new, archive_md5s = [], [], {}
+    if config.ARCHIVE_ENABLED:
+        archive_known, archive_new, archive_md5s = archive_items.plan(
+            conn, discovered_pdfs, excluded_patterns, by_permalink
+        )
+    discovered_pdfs = set(discovered_pdfs) | set(archive_known)
+
+    print(f"\nChecking {len(discovered_pdfs)} linked or already-indexed PDF(s)")
+    pdf_stats = index_pdfs(conn, discovered_pdfs, by_permalink, by_author_year, force_substr, md5s=archive_md5s)
+    if archive_new:
+        print(f"\nAdding up to {len(archive_new)} new PDF(s) from the archive.org account")
+        try:
+            new_stats = index_pdfs(
+                conn, archive_new, by_permalink, by_author_year, force_substr, md5s=archive_md5s,
+                deadline=time.time() + config.ARCHIVE_NEW_MAX_MINUTES * 60, isolate=True,
+            )
+        finally:
+            archive_items.close_pool()
+        archive_items.record_attempts(conn, archive_new[:new_stats["seen"]], archive_md5s)
+        discovered_pdfs |= set(archive_new)
+        for key, value in new_stats.items():
+            pdf_stats[key] += value
 
     mentions_removed = store.prune_citation_mentions(conn, set(discovered_pdfs))
     if mentions_removed:
@@ -815,6 +851,10 @@ def build(force_full=False, force_substr=None):
             f"blurb(s) ({citation_stats['unresolved_mentions']} blurb(s) still unresolved — no matching "
             f"link or reference page found)"
         )
+
+    opens_page = archive_items.link_pdfs_to_reference_pages(conn, by_permalink)
+    if opens_page:
+        print(f"{opens_page} PDF(s) open their reference page from the search card")
 
     audio_stats, audio_source_ids = _write_audio_sources(conn, auto_detected_audio_mentions)
     if audio_stats["sources"]:

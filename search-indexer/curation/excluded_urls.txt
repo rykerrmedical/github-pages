@@ -52,3 +52,10 @@ https://rykerrmedical.com/2022/06/13/acute-deterioration-in-mechanical-ventilati
 # (other posts likely link out similarly), but excluding this one
 # specific straggler is the safe, immediate fix.
 https://www.vpci.org.in/uploads/Correspondence%282%29.pdf
+
+# Left out of the archive.org account listing (Ryan, 2026-12-28): the ATLS
+# manual is a full textbook (uploaded to two items), and the OB/GYN file is an
+# extract of the full Field Reference Guides, which are already indexed.
+https://archive.org/download/doc-fisher-lms-activity-docs/ATLS_Manual_10th_2018.pdf
+https://archive.org/download/doc-fisher-podcast-edapp-refs/Advanced%20Trauma%20Life%20Support%20Student%20Manual%2C%2010th%20Edition.pdf
+https://archive.org/download/clinical-guides/Obstetrics%20%26%20Gynecology%20-%20extracted%20from%20full%20FRG%20document.pdf

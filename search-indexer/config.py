@@ -96,6 +96,21 @@ MIN_CHUNK_WORDS = 30  # drop tiny leftover chunks (e.g. a lone heading)
 # document.
 PDF_MAX_BYTES = 150 * 1024 * 1024  # safety cap on how large a linked PDF we'll fetch
 
+# Every PDF on Ryan's archive.org account is indexed too, linked from the site
+# or not (Ryan, 2026-12-28). See archive_items.py. Single files are left out in
+# curation/excluded_urls.txt.
+ARCHIVE_ENABLED = True
+ARCHIVE_UPLOADER = "ryan@rykerrmedical.com"
+# Items not listed file by file. A PDF in one of these is indexed only when a
+# site page links it, as before: textbooks are too big, and for the vent book
+# only the current, linked version should be searchable.
+ARCHIVE_SKIP_ITEMS = {"full_textbooks", "vent-book-draft-1"}
+ARCHIVE_FIRST_ITEMS = {"articles_shared_on_sm"}  # added first
+ARCHIVE_LAST_ITEMS = {"prolonged-casualty-care-guidelines-21-dec-2021-id-91"}  # JTS guidelines, added last
+ARCHIVE_NEW_PER_RUN = 75        # new PDFs added per nightly run
+ARCHIVE_NEW_MAX_MINUTES = 120   # don't start another new PDF after this long
+ARCHIVE_PDF_TIMEOUT_SECONDS = 900  # give up on a single PDF after this long
+
 # If a page's extracted text falls below this many characters even after
 # OCR (see PDF_ENABLE_OCR below), it's skipped with a warning rather than
 # indexed as empty.
