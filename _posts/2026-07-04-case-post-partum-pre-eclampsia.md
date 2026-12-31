@@ -3,7 +3,7 @@ layout: post
 title: "Case: Post Partum Pre-Eclampsia"
 date: 2026-07-04
 image: https://raw.githubusercontent.com/rykerrmedical/website-files/main/images/llc_thumbnail.jpg
-tags: [obstetrics/ gynecology, patient assessment]
+tags: [obstetrics/ gynecology, patient assessment, approved for coned/ ceus]
 blurb: case review of a female patient with post partum pre-eclampsia one week after giving birth unexpectedly
 ---
 
