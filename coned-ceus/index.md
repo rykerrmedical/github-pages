@@ -43,11 +43,11 @@ Feel free to sort by whatever need or preference, just know these are simply sug
 
 <!-- Courses come from _data/courses.yml; edit that file to add or change one -->
 <div id="ceu-courses" markdown="0">
-{% assign certs = "EMT,AEMT,Paramedic,Nurse,CCT" | split: "," %}
-{% assign cert_names = "EMT,EMT-I/ AEMT,Paramedic,Nurse,CCT Clinician" | split: "," %}
-{% assign cert_short = "EMT,AEMT,Medic,Nurse,CCT" | split: "," %}
+{% assign certs = "EMT,Paramedic,Nurse,CCT" | split: "," %}
+{% assign cert_names = "EMT,Paramedic,Nurse,CCT Clinician" | split: "," %}
+{% assign cert_short = "EMT,Medic,Nurse,CCT" | split: "," %}
 {% assign settings = "Pre-hospital/ Transport,Emergency,ICU" | split: "," %}
-{% assign settings_short = "Pre-hosp/ Transp,Emerg,ICU" | split: "," %}
+{% assign settings_short = "EMS,Emerg,ICU" | split: "," %}
 {% assign courses = site.data.courses | where: "live", true %}
 {% assign categories = courses | map: "category" | uniq | sort %}
 {% assign formats = courses | map: "format" | uniq | sort %}
@@ -98,7 +98,6 @@ Feel free to sort by whatever need or preference, just know these are simply sug
   <thead>
     <tr>
       <th scope="col" class="ceu-name">course</th>
-      <th scope="col">hrs</th>
       {% for c in certs %}<th scope="col" title="{{ cert_names[forloop.index0] }}">{{ cert_short[forloop.index0] }}</th>{% endfor %}
       {% for s in settings %}<th scope="col" title="{{ s }}"{% if forloop.first %} class="ceu-split"{% endif %}>{{ settings_short[forloop.index0] }}</th>{% endfor %}
     </tr>
@@ -106,8 +105,7 @@ Feel free to sort by whatever need or preference, just know these are simply sug
   <tbody>
     {% for course in courses %}
     <tr data-certs="{{ course.best_certs | join: '|' }}|{{ course.also_certs | join: '|' }}" data-settings="{{ course.best_settings | join: '|' }}|{{ course.also_settings | join: '|' }}" data-format="{{ course.format | escape }}" data-subjects="category:{{ course.category | escape }}{% for t in course.tags %}|tag:{{ t | escape }}{% endfor %}">
-      <th scope="row" class="ceu-name"><a href="{{ course.link }}">{{ course.title | escape }}</a><small>{{ course.category | escape }}</small></th>
-      <td>{{ course.hours }}</td>
+      <th scope="row" class="ceu-name"><a href="{{ course.link }}">{{ course.title | escape }}</a><small>{{ course.category | escape }} - {{ course.hours }} hr{% unless course.hours == 1 %}s{% endunless %}</small></th>
       {% for c in certs %}<td>{% if course.best_certs contains c %}<span class="ceu-dot ceu-best" role="img" aria-label="great fit"></span>{% elsif course.also_certs contains c %}<span class="ceu-dot ceu-also" role="img" aria-label="still useful"></span>{% endif %}</td>{% endfor %}
       {% for s in settings %}<td{% if forloop.first %} class="ceu-split"{% endif %}>{% if course.best_settings contains s %}<span class="ceu-dot ceu-best" role="img" aria-label="great fit"></span>{% elsif course.also_settings contains s %}<span class="ceu-dot ceu-also" role="img" aria-label="still useful"></span>{% endif %}</td>{% endfor %}
     </tr>
@@ -138,10 +136,11 @@ Feel free to sort by whatever need or preference, just know these are simply sug
   .ceu-best { background: #f2f2f2; }
   body.high-contrast .ceu-dot { border-color: #060608; }
   body.high-contrast .ceu-best { background: #060608; }
-  .ceu-chart { width: 100%; table-layout: fixed; border-collapse: collapse; margin: 0 0 2rem 0; font-size: 0.8rem; line-height: 1.35; }
+  .ceu-chart { width: 100%; table-layout: fixed; border-collapse: collapse; margin: 0 0 2rem 0; font-size: 0.95rem; line-height: 1.35; }
+  .ceu-chart .ceu-dot { width: 0.55rem; height: 0.55rem; border-width: 1.5px; vertical-align: middle; }
   .ceu-chart th, .ceu-chart td { border-bottom: 1px solid #4a4a4a; padding: 0.55rem 0.1rem; text-align: center; vertical-align: middle; }
-  .ceu-chart thead th { background: #a31232; color: #f2f2f2; border-bottom: none; font-weight: 600; }
-  .ceu-chart .ceu-name { width: 32%; text-align: left; padding-left: 0.5rem; padding-right: 0.5rem; }
+  .ceu-chart thead th { background: #a31232; color: #f2f2f2; border-bottom: none; font-weight: 600; font-size: 0.85rem; }
+  .ceu-chart .ceu-name { width: 40%; text-align: left; padding-left: 0.5rem; padding-right: 0.5rem; }
   .ceu-chart .ceu-name small { display: block; font-weight: normal; margin-top: 0.15rem; }
   .ceu-chart .ceu-split { border-left: 1px solid #747373; }
   body.high-contrast .ceu-chart thead th { background: #747373; color: #060608; }
