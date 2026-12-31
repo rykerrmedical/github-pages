@@ -15,17 +15,17 @@
 #   also_settings
 #
 # Spell these exactly like this:
-#   certs:     EMT, AEMT, Paramedic, Nurse, CCT
+#   certs:     EMT, Paramedic, Nurse, CCT
 #   settings:  Pre-hospital/ Transport, Emergency, ICU
 
 - title: "Video: Oxygen Haterz"
-  live: no
+  live: yes
   link: https://lms.rykerrmedical.com/course/view.php?id=23
   hours: 1
   format: video
   category: "Airway, Respiration & Ventilation"
   tags: [pathophysiology, pharmacology]
-  best_certs: [EMT, AEMT, Paramedic]
+  best_certs: [EMT, Paramedic]
   also_certs: [Nurse, CCT]
   best_settings: [Pre-hospital/ Transport, Emergency]
   also_settings: [ICU]
@@ -77,7 +77,7 @@
   format: podcast
   category: "Trauma"
   tags: [trauma]
-  best_certs: [AEMT, Paramedic, CCT]
+  best_certs: [Paramedic, CCT]
   also_certs: [EMT, Nurse]
   best_settings: [Pre-hospital/ Transport]
   also_settings: [Emergency]
@@ -103,8 +103,8 @@
   format: video
   category: "Medical"
   tags: [hemodynamics, patient assessment]
-  best_certs: [AEMT, Paramedic, CCT]
-  also_certs: [EMT, Nurse]
+  best_certs: [EMT, Paramedic, CCT]
+  also_certs: [Nurse]
   best_settings: [Pre-hospital/ Transport]
   also_settings: [Emergency, ICU]
   blurb: "Watch the video in Moodle (versus [where it normally lives over on YouTube](https://www.youtube.com/watch?v=DIS8a58aL6A)) and then work thru the questions that go along with it."
@@ -130,7 +130,7 @@
   category: "Special Considerations, Other (Ob/ Gyn)"
   tags: [obstetrics/ gynecology, patient assessment]
   best_certs: [Paramedic, Nurse, CCT]
-  also_certs: [EMT, AEMT]
+  also_certs: [EMT]
   best_settings: [Pre-hospital/ Transport, Emergency]
   also_settings: [ICU]
   blurb: "[Read the blog](https://www.rykerrmedical.com/2026/07/04/case-post-partum-pre-eclampsia.html), work thru the Moodle course (which includes a cursory review of the references cited), then get them credits!"
