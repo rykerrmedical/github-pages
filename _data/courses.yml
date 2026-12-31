@@ -1,0 +1,136 @@
+# CEU courses for /coned-ceus/
+#
+# This one file fills in the dropdowns, the chart and the course list.
+# To add a course: copy a whole block, paste it where you want it to show up,
+# and edit it. The page updates itself on the next push.
+#
+#   live:            yes = shows on the page, no = hidden
+#   format:          video, podcast, blog or book (new ones get added to the dropdown too)
+#   category:        the official CEU category, same as the certificate
+#   tags:            subject areas, same list as the blog and podcast
+#                    (new categories and tags get added to the dropdown automatically)
+#   best_certs /     who it's a great fit for (filled dot)
+#   best_settings
+#   also_certs /     still useful for (open dot); use [] for none
+#   also_settings
+#
+# Spell these exactly like this:
+#   certs:     EMT, AEMT, Paramedic, Nurse, CCT
+#   settings:  Pre-hospital/ Transport, Emergency, ICU
+
+- title: "Video: Oxygen Haterz"
+  live: no
+  link: https://lms.rykerrmedical.com/course/view.php?id=23
+  hours: 1
+  format: video
+  category: "Airway, Respiration & Ventilation"
+  tags: [pathophysiology, pharmacology]
+  best_certs: [EMT, AEMT, Paramedic]
+  also_certs: [Nurse, CCT]
+  best_settings: [Pre-hospital/ Transport, Emergency]
+  also_settings: [ICU]
+  blurb: "Watch the video in Moodle (versus [where it normally lives over on YouTube](https://youtu.be/JlZKCXx4Qqw)) and answer questions along the way about when oxygen helps, when it hurts and when to titrate."
+
+- title: "Vent Book v1 Review"
+  live: yes
+  link: https://lms.rykerrmedical.com/course/view.php?id=21
+  hours: 8
+  format: book
+  category: "Airway, Respiration & Ventilation"
+  tags: [mechanical ventilation]
+  best_certs: [Paramedic, Nurse, CCT]
+  also_certs: []
+  best_settings: [Pre-hospital/ Transport, ICU]
+  also_settings: [Emergency]
+  blurb: "Review questions for the book: [Rykerr Medical's Vent Management Guide for Invasive Mechanical Ventilation in Transport](https://www.rykerrmedical.com/clinical-resources/vent-management/).  180 questions or so to make sure that you dial in everything contained in that manual."
+
+- title: "Blog: Dead Space Illustrations"
+  live: yes
+  link: https://lms.rykerrmedical.com/course/view.php?id=18
+  hours: 1
+  format: blog
+  category: "Airway, Respiration & Ventilation"
+  tags: [mechanical ventilation, pathophysiology]
+  best_certs: [Nurse, CCT]
+  also_certs: [Paramedic]
+  best_settings: [Pre-hospital/ Transport, ICU]
+  also_settings: [Emergency]
+  blurb: "This activity includes a re-presentation of content from the [Blog: Dead Space Illustrations](https://www.rykerrmedical.com/2021/06/20/dead-space-illustrations.html) and associated review questions."
+
+- title: "Blog: Chest Tube Management in Transport"
+  live: yes
+  link: https://lms.rykerrmedical.com/course/view.php?id=17
+  hours: 1
+  format: blog
+  category: "Trauma"
+  tags: [chest tubes, trauma, pathophysiology]
+  best_certs: [Nurse, CCT]
+  also_certs: [Paramedic]
+  best_settings: [Pre-hospital/ Transport]
+  also_settings: [Emergency, ICU]
+  blurb: "Brush up on your knowledge of chest tube management with this CEU activity based on the [Blog: Chest Tube Management in Transport](https://www.rykerrmedical.com/2025/01/07/chest-tubes.html) that is full of awesome info and a few great illustrations :)"
+
+- title: "Podcast: Trauma Questions & More w/ Doc Fisher"
+  live: yes
+  link: https://lms.rykerrmedical.com/course/view.php?id=16
+  hours: 1
+  format: podcast
+  category: "Trauma"
+  tags: [trauma]
+  best_certs: [AEMT, Paramedic, CCT]
+  also_certs: [EMT, Nurse]
+  best_settings: [Pre-hospital/ Transport]
+  also_settings: [Emergency]
+  blurb: "After listening to our chat with Doc Fisher (over at [the podcast page](https://www.rykerrmedical.com/podcast/#trauma-questions-and-more-w-doc-fisher)), get credit for doing so by answering just a few questions on the stuff we chat about."
+
+- title: "Video: Stylets & Bougies for Kiddos"
+  live: yes
+  link: https://lms.rykerrmedical.com/course/view.php?id=19
+  hours: 1
+  format: video
+  category: "Special Considerations, Pediatrics"
+  tags: [airway, pediatrics]
+  best_certs: [Paramedic, CCT]
+  also_certs: [Nurse]
+  best_settings: [Pre-hospital/ Transport, Emergency]
+  also_settings: [ICU]
+  blurb: "Watch the video in Moodle (versus [where it normally lives over on YouTube](https://youtu.be/in8RQ8yzBU0?si=2ERwD_MCAoQzVbAZ)) and then answer a few questions to make sure you've got all the key points handled."
+
+- title: "Video: Perfusion Index in EMS"
+  live: yes
+  link: https://lms.rykerrmedical.com/course/view.php?id=20
+  hours: 1
+  format: video
+  category: "Medical"
+  tags: [hemodynamics, patient assessment]
+  best_certs: [AEMT, Paramedic, CCT]
+  also_certs: [EMT, Nurse]
+  best_settings: [Pre-hospital/ Transport]
+  also_settings: [Emergency, ICU]
+  blurb: "Watch the video in Moodle (versus [where it normally lives over on YouTube](https://www.youtube.com/watch?v=DIS8a58aL6A)) and then work thru the questions that go along with it."
+
+- title: "Podcast: Wes & Ryan on Ketamine, Finger Thor & POCUS in EMS"
+  live: yes
+  link: https://lms.rykerrmedical.com/course/view.php?id=15
+  hours: 1.5
+  format: podcast
+  category: "Medical"
+  tags: [pocus, trauma, chest tubes, patient assessment, pathophysiology, pharmacology]
+  best_certs: [Paramedic, CCT]
+  also_certs: [Nurse]
+  best_settings: [Pre-hospital/ Transport]
+  also_settings: [Emergency]
+  blurb: "After listening to Wes & Ryan chat about ketamine, finger thoracostomy and POCUS (over at [the podcast page](https://www.rykerrmedical.com/podcast/#wes-ryan-on-ketamine-finger-thor-pocus-in-ems)), get credit for doing so by answering a few questions on the stuff we chat about."
+
+- title: "Blog: Post Partum Pre-Eclampsia"
+  live: yes
+  link: https://lms.rykerrmedical.com/course/view.php?id=22
+  hours: 1
+  format: blog
+  category: "Special Considerations, Other (Ob/ Gyn)"
+  tags: [obstetrics/ gynecology, patient assessment]
+  best_certs: [Paramedic, Nurse, CCT]
+  also_certs: [EMT, AEMT]
+  best_settings: [Pre-hospital/ Transport, Emergency]
+  also_settings: [ICU]
+  blurb: "[Read the blog](https://www.rykerrmedical.com/2026/07/04/case-post-partum-pre-eclampsia.html), work thru the Moodle course (which includes a cursory review of the references cited), then get them credits!"

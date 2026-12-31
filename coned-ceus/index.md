@@ -38,46 +38,154 @@ CEU offerings are being hosted on Moodle at [lms.rykerrmedical.com](https://lms.
 <br>
 
 ### Summary of Offerings
-[**Vent Book v1 Review - 8 hours - Airway, Respiration & Ventilation**](https://lms.rykerrmedical.com/course/view.php?id=21)
-<br>
-Review questions for the book: [Rykerr Medical's Vent Management Guide for Invasive Mechanical Ventilation in Transport](https://www.rykerrmedical.com/clinical-resources/vent-management/).  180 questions or so to make sure that you dial in everything contained in that manual.
-<br>
-<br>
-[**Blog: Dead Space Illustrations - 1 hour - Airway, Respiration & Ventilation**](https://lms.rykerrmedical.com/course/view.php?id=18)
-<br>
-This activity includes a re-presentation of content from the [Blog: Dead Space Illustrations](https://www.rykerrmedical.com/2021/06/20/dead-space-illustrations.html) and associated review questions.
-<br>
-<br>
-[**Blog: Chest Tube Management in Transport - 1 hour - Trauma**](https://lms.rykerrmedical.com/course/view.php?id=17)
-<br>
-Brush up on your knowledge of chest tube management with this CEU activity based on the [Blog: Chest Tube Management in Transport](https://www.rykerrmedical.com/2025/01/07/chest-tubes.html) that is full of awesome info and a few great illustrations :)
-<br>
-<br>
-[**Podcast: Trauma Questions & More w/ Doc Fisher - 1 hour - Trauma**](https://lms.rykerrmedical.com/course/view.php?id=16)
-<br>
-After listening to our chat with Doc Fisher (over at [the podcast page](https://www.rykerrmedical.com/podcast/#trauma-questions-and-more-w-doc-fisher)), get credit for doing so by answering just a few questions on the stuff we chat about.
-<br>
-<br>
-[**Video: Stylets & Bougies for Kiddos - 1 hour - Special Considerations, Pediatrics**](https://lms.rykerrmedical.com/course/view.php?id=19)
-<br>
-Watch the video in Moodle (versus [where it normally lives over on YouTube](https://youtu.be/in8RQ8yzBU0?si=2ERwD_MCAoQzVbAZ)) and then answer a few questions to make sure you've got all the key points handled.
-<br>
-<br>
-[**Video: Perfusion Index in EMS - 1 hour - Medical**](https://lms.rykerrmedical.com/course/view.php?id=20)
-<br>
-Watch the video in Moodle (versus [where it normally lives over on YouTube](https://www.youtube.com/watch?v=DIS8a58aL6A)) and then work thru the questions that go along with it.
-<br>
-<br>
-[**Podcast: Wes & Ryan on Ketamine, Finger Thor & POCUS in EMS - 1.5 hours - Medical**](https://lms.rykerrmedical.com/course/view.php?id=15)
-<br>
-After listening to Wes & Ryan chat about ketamine, finger thoracostomy and POCUS (over at [the podcast page](https://www.rykerrmedical.com/podcast/#wes-ryan-on-ketamine-finger-thor-pocus-in-ems)), get credit for doing so by answering a few questions on the stuff we chat about.
-<br>
-<br>
-[**Blog: Post Partum Pre-Eclampsia - 1 hour - Special Considerations, Other (Ob/ Gyn)**](https://lms.rykerrmedical.com/course/view.php?id=22)
-<br>
-[Read the blog](https://www.rykerrmedical.com/2026/07/04/case-post-partum-pre-eclampsia.html), work thru the Moodle course (which includes a cursory review of the references cited), then get them credits!
-<br>
-<br>
+
+Feel free to sort by whatever need or preference, just know these are simply suggestions and anyone can take any course.
+
+<!-- Courses come from _data/courses.yml; edit that file to add or change one -->
+<div id="ceu-courses" markdown="0">
+{% assign certs = "EMT,AEMT,Paramedic,Nurse,CCT" | split: "," %}
+{% assign cert_names = "EMT,EMT-I/ AEMT,Paramedic,Nurse,CCT Clinician" | split: "," %}
+{% assign cert_short = "EMT,AEMT,Medic,Nurse,CCT" | split: "," %}
+{% assign settings = "Pre-hospital/ Transport,Emergency,ICU" | split: "," %}
+{% assign settings_short = "Pre-hosp/ Transp,Emerg,ICU" | split: "," %}
+{% assign courses = site.data.courses | where: "live", true %}
+{% assign categories = courses | map: "category" | uniq | sort %}
+{% assign formats = courses | map: "format" | uniq | sort %}
+{% assign tag_string = "" %}
+{% for course in courses %}{% for t in course.tags %}{% assign tag_string = tag_string | append: t | append: "|" %}{% endfor %}{% endfor %}
+{% assign tags = tag_string | split: "|" | uniq | sort %}
+
+<div class="ceu-filters">
+  <div>
+    <label for="ceu-cert">cert/ license/ level:</label>
+    <select id="ceu-cert">
+      <option value="">all certs</option>
+      {% for c in certs %}<option value="{{ c }}">{{ cert_names[forloop.index0] | downcase }}</option>{% endfor %}
+    </select>
+  </div>
+  <div>
+    <label for="ceu-setting">clinical setting:</label>
+    <select id="ceu-setting">
+      <option value="">all settings</option>
+      {% for s in settings %}<option value="{{ s }}">{{ s | downcase }}</option>{% endfor %}
+    </select>
+  </div>
+  <div>
+    <label for="ceu-category">CEU category/ subject area:</label>
+    <select id="ceu-category">
+      <option value="">all categories</option>
+      <optgroup label="ceu category">
+        {% for c in categories %}<option value="category:{{ c | escape }}">{{ c | downcase | escape }}</option>{% endfor %}
+      </optgroup>
+      <optgroup label="subject area">
+        {% for t in tags %}<option value="tag:{{ t | escape }}">{{ t | downcase | escape }}</option>{% endfor %}
+      </optgroup>
+    </select>
+  </div>
+  <div>
+    <label for="ceu-format">format:</label>
+    <select id="ceu-format">
+      <option value="">all formats</option>
+      {% for f in formats %}<option value="{{ f | escape }}">{{ f | downcase | escape }}</option>{% endfor %}
+    </select>
+  </div>
+</div>
+
+<p class="ceu-key"><span class="ceu-dot ceu-best"></span> great fit &nbsp;&nbsp; <span class="ceu-dot ceu-also"></span> still useful</p>
+<p id="ceu-none" role="status" hidden>Nothing for that combo yet; try changing one of the dropdowns.</p>
+
+<table class="ceu-chart">
+  <thead>
+    <tr>
+      <th scope="col" class="ceu-name">course</th>
+      <th scope="col">hrs</th>
+      {% for c in certs %}<th scope="col" title="{{ cert_names[forloop.index0] }}">{{ cert_short[forloop.index0] }}</th>{% endfor %}
+      {% for s in settings %}<th scope="col" title="{{ s }}"{% if forloop.first %} class="ceu-split"{% endif %}>{{ settings_short[forloop.index0] }}</th>{% endfor %}
+    </tr>
+  </thead>
+  <tbody>
+    {% for course in courses %}
+    <tr data-certs="{{ course.best_certs | join: '|' }}|{{ course.also_certs | join: '|' }}" data-settings="{{ course.best_settings | join: '|' }}|{{ course.also_settings | join: '|' }}" data-format="{{ course.format | escape }}" data-subjects="category:{{ course.category | escape }}{% for t in course.tags %}|tag:{{ t | escape }}{% endfor %}">
+      <th scope="row" class="ceu-name"><a href="{{ course.link }}">{{ course.title | escape }}</a><small>{{ course.category | escape }}</small></th>
+      <td>{{ course.hours }}</td>
+      {% for c in certs %}<td>{% if course.best_certs contains c %}<span class="ceu-dot ceu-best" role="img" aria-label="great fit"></span>{% elsif course.also_certs contains c %}<span class="ceu-dot ceu-also" role="img" aria-label="still useful"></span>{% endif %}</td>{% endfor %}
+      {% for s in settings %}<td{% if forloop.first %} class="ceu-split"{% endif %}>{% if course.best_settings contains s %}<span class="ceu-dot ceu-best" role="img" aria-label="great fit"></span>{% elsif course.also_settings contains s %}<span class="ceu-dot ceu-also" role="img" aria-label="still useful"></span>{% endif %}</td>{% endfor %}
+    </tr>
+    {% endfor %}
+  </tbody>
+</table>
+
+<div class="ceu-list">
+  {% for course in courses %}
+  <div class="ceu-course" data-certs="{{ course.best_certs | join: '|' }}|{{ course.also_certs | join: '|' }}" data-settings="{{ course.best_settings | join: '|' }}|{{ course.also_settings | join: '|' }}" data-format="{{ course.format | escape }}" data-subjects="category:{{ course.category | escape }}{% for t in course.tags %}|tag:{{ t | escape }}{% endfor %}">
+    <a href="{{ course.link }}"><strong>{{ course.title | escape }} - {{ course.hours }} hour{% unless course.hours == 1 %}s{% endunless %} - {{ course.category | escape }}</strong></a>
+    <p class="ceu-fit"><span class="ceu-dot ceu-best"></span> {{ course.best_certs | join: ", " }}; {{ course.best_settings | join: ", " }}</p>
+    {% if course.also_certs.size > 0 or course.also_settings.size > 0 %}<p class="ceu-fit"><span class="ceu-dot ceu-also"></span> {{ course.also_certs | join: ", " }}{% if course.also_certs.size > 0 and course.also_settings.size > 0 %}; {% endif %}{{ course.also_settings | join: ", " }}</p>{% endif %}
+    {{ course.blurb | markdownify }}
+  </div>
+  {% endfor %}
+</div>
+
+<style>
+  .ceu-filters { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 0 1rem; }
+  .ceu-filters > div { min-width: 0; }
+  .ceu-filters label { display: block; margin: 0; }
+  .ceu-filters select { width: 100%; box-sizing: border-box; font-family: inherit; margin-top: 0.25rem; }
+  .ceu-filters select:focus-visible { outline: 2px solid #f2f2f2; outline-offset: 2px; }
+  body.high-contrast .ceu-filters select:focus-visible { outline-color: #060608; }
+  .ceu-key { margin: 0 0 0.75rem 0; }
+  .ceu-dot { display: inline-block; width: 0.8rem; height: 0.8rem; box-sizing: border-box; border-radius: 50%; border: 2px solid #f2f2f2; vertical-align: -0.05rem; }
+  .ceu-best { background: #f2f2f2; }
+  body.high-contrast .ceu-dot { border-color: #060608; }
+  body.high-contrast .ceu-best { background: #060608; }
+  .ceu-chart { width: 100%; table-layout: fixed; border-collapse: collapse; margin: 0 0 2rem 0; font-size: 0.8rem; line-height: 1.35; }
+  .ceu-chart th, .ceu-chart td { border-bottom: 1px solid #4a4a4a; padding: 0.55rem 0.1rem; text-align: center; vertical-align: middle; }
+  .ceu-chart thead th { background: #a31232; color: #f2f2f2; border-bottom: none; font-weight: 600; }
+  .ceu-chart .ceu-name { width: 32%; text-align: left; padding-left: 0.5rem; padding-right: 0.5rem; }
+  .ceu-chart .ceu-name small { display: block; font-weight: normal; margin-top: 0.15rem; }
+  .ceu-chart .ceu-split { border-left: 1px solid #747373; }
+  body.high-contrast .ceu-chart thead th { background: #747373; color: #060608; }
+  body.high-contrast .ceu-chart th, body.high-contrast .ceu-chart td { border-bottom-color: #ccc; }
+  .ceu-course { margin-bottom: 1.75rem; }
+  .ceu-course p { margin: 0.35rem 0 0 0; }
+  #ceu-courses [hidden] { display: none; }
+  @media (max-width: 768px) { .ceu-chart { display: none; } }
+  @media (min-width: 769px) { .ceu-fit { display: none; } }
+</style>
+
+<script>
+(function () {
+  const root = document.getElementById('ceu-courses');
+  const cert = document.getElementById('ceu-cert');
+  const setting = document.getElementById('ceu-setting');
+  const category = document.getElementById('ceu-category');
+  const format = document.getElementById('ceu-format');
+  const items = Array.from(root.querySelectorAll('[data-subjects]'));
+  const none = document.getElementById('ceu-none');
+  const chart = root.querySelector('.ceu-chart');
+
+  function apply() {
+    let shown = 0;
+    items.forEach(item => {
+      const match =
+        (!cert.value || item.dataset.certs.split('|').includes(cert.value)) &&
+        (!setting.value || item.dataset.settings.split('|').includes(setting.value)) &&
+        (!category.value || item.dataset.subjects.split('|').includes(category.value)) &&
+        (!format.value || item.dataset.format === format.value);
+      item.hidden = !match;
+      if (match) shown++;
+    });
+    none.hidden = shown > 0;
+    chart.hidden = shown === 0;
+  }
+
+  [cert, setting, category, format].forEach(select => select.addEventListener('change', apply));
+  // apply now so a selection the browser remembered is honored on load
+  apply();
+})();
+</script>
+</div>
+
 ...more to come soon!
 
 <br>
